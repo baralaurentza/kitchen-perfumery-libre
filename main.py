@@ -42,8 +42,10 @@ RECIPE = (
 )
 
 
-# Revision: total checked by hand, 6.0 g of aroma
-# material in 24 g alcohol; "rest 2 days" added so
+# Revision tonight: re-added every gram after the
+# rejection, 0.4+0.6+0.4+0.5+0.6+0.7+1.2+0.5+0.8
+# +0.3 = 6.0 g aroma material in 24 g alcohol, a
+# clean 20 percent load. "Rest 2 days" stays so
 # sediment settles before decanting, the step most
 # beginner recipes forget and then spray grit.
 def main():
